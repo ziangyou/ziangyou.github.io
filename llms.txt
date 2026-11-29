@@ -19,7 +19,7 @@
 
 ## 地方與生活資訊頁
 
-- [2026 屏東市北區市民代表選舉懶人包](https://ziangyou.tw/pingtung-north-district.html)：北區 20 個里、選 9 席、市民代表做什麼、研究費與上屆得票。
+- [2026 屏東市北區市民代表選區整理](https://ziangyou.tw/pingtung-north-district.html)：北區 20 個里、選 9 席、市民代表做什麼、研究費與上屆得票。
 - [台灣前進陣線在屏東](https://ziangyou.tw/taiwan-forward-pingtung.html)：四黨組成、在屏東推薦的候選人、夥伴行程。
 - [屏東市路燈報修](https://ziangyou.tw/streetlight-repair.html)：路燈壞了打 1999，報修要講清楚的 4 件事。
 
@@ -40,7 +40,7 @@
 - [北區市場消防安全](https://ziangyou.tw/policies/market-fire-safety.html)：消防車進不去的市場，以及申請政府資訊公開後的回覆與四項建議。
 - [公園滯洪與防災教育](https://ziangyou.tw/policies/park-flood-resilience.html)：北區公園綠地滯洪改善進度公開、防災教育扎根社區。
 - [屏東公園二手菸](https://ziangyou.tw/policies/park-smoke-free.html)：三區分流加傍晚聯合稽查的建議方向。
-- [彩虹平權承諾](https://ziangyou.tw/policies/gender-friendly.html)：親職空間、夜間照明、友善廁所、性別預算審查。
+- [彩虹平權問卷](https://ziangyou.tw/policies/gender-friendly.html)：親職空間、夜間照明、友善廁所、性別預算審查。
 - [補習班、教練、教保、醫事人員裁罰查詢工具](https://ziangyou.tw/policies/child-safety-tools.html)：7 個查詢管道（6 個官方系統＋1 個民間彙整工具），讓家長與市民自己動手查。
 - [65 歲以上免健保費與中小企業](https://ziangyou.tw/policies/nhi-premium-sme.html)：三讀後中小企業要算的那筆帳。
 
