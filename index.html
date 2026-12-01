@@ -32,7 +32,7 @@
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     :root{--teal:#12A88A;--teal-text:#09604F;--teal-light:#1ECFAD;--teal-dark:#0C7A65;--gold:#EEC030;--dark:#071622;--dark-2:#0D2A38;--text:#1A2E28;--muted:#557A6E;--pale:#EAF5F1;--white:#fff;--border:#C8E8DF;--radius:12px;--shadow:0 4px 24px rgba(12,122,101,.12)}
-    html{scroll-behavior:smooth}
+    html{scroll-behavior:smooth;font-size:112.5%}
     body{font-family:'Noto Sans TC',sans-serif;color:var(--text);background:var(--white);line-height:1.7}
     a{color:inherit;text-decoration:none}
     img{max-width:100%;display:block}
@@ -107,6 +107,8 @@
     .about-photo{width:100%;border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
     .about-photo img{width:100%;height:auto;display:block}
     .timeline{list-style:none;position:relative;padding-left:28px}
+    #about .timeline{display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+    #about .timeline::before{display:none}
     .timeline::before{content:'';position:absolute;left:6px;top:0;bottom:0;width:2px;background:var(--border)}
     .timeline li{position:relative;margin-bottom:28px}
     .timeline li::before{content:'';position:absolute;left:-25px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--teal);border:2px solid var(--white);box-shadow:0 0 0 3px var(--teal)}
@@ -229,6 +231,7 @@
       .party-logos-row{justify-content:center}
       .about-grid{grid-template-columns:1fr}
       .about-photo{max-width:280px;margin:0 auto}
+      #about .timeline{grid-template-columns:1fr}
       .press-grid{grid-template-columns:1fr}
       .contact-grid{grid-template-columns:1fr}
       .form-row{grid-template-columns:1fr}
@@ -308,7 +311,7 @@
   .advisor-org { font-size:.75rem; margin-top:2px; }
 
   /* === 長輩友善字體放大 === */
-  body { font-size: 17px; }
+  body { font-size: 19px; }
   .section-sub { font-size: 1.05rem; margin-bottom: 40px; }
   .issue-card p { font-size: .95rem; }
   .issue-card h3 { font-size: 1.1rem; }
@@ -377,6 +380,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
   <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "游子昂是誰？", "acceptedAnswer": {"@type": "Answer", "text": "游子昂是格外農品共同創辦人暨執行長、台灣食農創生發展協會（日日好田 Farmy Life）理事長、台灣綠黨中央評議委員。2015 年開始收購格外品，做農產加工、食農教育；2026 年代表台灣綠黨參選屏東市北區（第四選區）市民代表，沒有當選；選後以市民身分繼續追北區的陳情案。"}}]}
   </script>
+<script>/*MOVED-ANCHORS*/(function(){var h=location.hash.slice(1);if(["platform","progress","toolbox","videos","moments"].indexOf(h)>-1){location.replace("/greens.html#"+h);}})();</script>
 </head>
 <body>
 
@@ -394,7 +398,6 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
       <a href="#greens">綠黨與問政</a>
       <a href="#schedule">講座行程</a>
       <a href="#media">媒體</a>
-      <a href="#videos">短影音</a>
       <a href="#contact">聯絡</a>
     </div>
     <a href="/join.html" class="nav-cta">反映問題</a>
@@ -407,7 +410,6 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
     <a href="#greens" onclick="closeMenu()">綠黨與問政</a>
     <a href="#schedule" onclick="closeMenu()">講座行程</a>
     <a href="#media" onclick="closeMenu()">媒體</a>
-    <a href="#videos" onclick="closeMenu()">短影音</a>
     <a href="/join.html" onclick="closeMenu()">反映問題</a>
     <a href="#contact" onclick="closeMenu()">聯絡</a>
   </div>
@@ -446,21 +448,21 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
     <div class="issues-grid">
 
       <div class="issue-card">
-        <div class="issue-icon">🍊</div>
+        <img class="role-logo" src="images/logo-goodwillfoods.png" alt="格外農品 GoodWill Foods 標誌" style="height:56px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>格外農品 共同創辦人暨執行長</h3>
         <p>2015 年成立，收購規格外的農產品做成果茶醬。2025 年 12 月登錄創櫃板，股票代號 7401。</p>
         <a href="#goodwillfoods" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">看格外農品的工作 →</a>
       </div>
 
       <div class="issue-card">
-        <div class="issue-icon">🌾</div>
+        <img class="role-logo" src="images/logo-tfaa.png" alt="社團法人台灣食農創生發展協會標誌" style="height:64px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>台灣食農創生發展協會 理事長</h3>
         <p>協會對外品牌是「日日好田 Farmy Life」，做食農教育、企業 ESG 食農合作和地方創生。</p>
         <a href="#farmylife" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">看協會的工作 →</a>
       </div>
 
       <div class="issue-card">
-        <div class="issue-icon">🌿</div>
+        <img class="role-logo" src="images/logo-greenparty.jpg" alt="台灣綠黨標誌" style="height:72px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>台灣綠黨 中央評議委員</h3>
         <p>2026 年代表台灣綠黨參選屏東市北區市民代表。選後以市民身分繼續追屏東的陳情案，案號和機關回覆整理在問政進度總表。</p>
         <a href="#greens" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">看綠黨與問政 →</a>
@@ -473,6 +475,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 <!-- ======= 格外農品 ======= -->
 <section id="goodwillfoods" class="section">
   <div class="container">
+    <img class="block-logo" src="images/logo-goodwillfoods.png" alt="格外農品 GoodWill Foods 標誌" style="height:56px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
     <div class="badge">格外農品</div>
     <h2 class="section-title">格外農品<span>共同創辦人暨執行長</span></h2>
     <p class="section-sub">格外農品 2015 年在高雄成立，收購外觀不符市場規格的農產品，加工成果茶醬，供應餐飲業和企業。</p>
@@ -485,6 +488,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 <!-- ======= 日日好田協會 ======= -->
 <section id="farmylife" class="section" style="background:var(--pale);">
   <div class="container">
+    <img class="block-logo" src="images/logo-tfaa.png" alt="社團法人台灣食農創生發展協會標誌" style="height:64px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
     <div class="badge">日日好田協會</div>
     <h2 class="section-title">台灣食農創生發展協會<span>理事長</span></h2>
     <p class="section-sub">社團法人台灣食農創生發展協會的對外品牌是「日日好田 Farmy Life」。我從 2022 年起擔任理事長。</p>
@@ -497,6 +501,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 <!-- ======= 綠黨與問政 ======= -->
 <section id="greens" class="section">
   <div class="container">
+    <img class="block-logo" src="images/logo-greenparty.jpg" alt="台灣綠黨標誌" style="height:72px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
     <div class="badge">綠黨與問政</div>
     <h2 class="section-title">台灣綠黨<span>中央評議委員</span></h2>
     <p class="section-sub">2012–2014 年任台灣綠黨高雄支黨部召集人，2014–2015 年任台南支黨部評議委員會主任委員。2026 年代表台灣綠黨參選屏東市北區市民代表，沒有當選；選後以市民身分繼續追屏東的陳情案。</p>
@@ -509,12 +514,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
 <section id="about" class="section">
   <div class="container">
-    <div class="about-grid">
-      <div>
-        <div class="about-photo">
-          <img src="images/about-photo.jpg" alt="游子昂">
-        </div>
-      </div>
+    <div class="about-grid" style="grid-template-columns:1fr">
       <div>
         <div class="badge">關於游子昂</div>
         <h2 class="section-title">學歷與<span>經歷</span></h2>
@@ -1274,121 +1274,6 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
   </div>
 </section>
 
-<!-- ======= VIDEOS (短影音；內容由 市民代表\官網影片\build_videos.py 自動產生，勿手改) ======= -->
-<section id="videos" class="section">
-  <div class="container">
-    <div class="badge">短影音</div>
-    <h2 class="section-title">拍給大家看的<span>短影音</span></h2>
-    <p class="section-sub">2026 年參選期間拍的問政進度、掃街、發面紙，還有台灣前進陣線的 MV 與支持小黨的影片，新的放最上面。點了就能播。問政的最新進度和機關回覆，以<a href="/policies/progress.html">問政進度總表</a>為準。</p>
-    <style>
-      .vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
-      @media(min-width:768px){.vgrid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}}
-      .vcard{margin:0;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-      .vcard video{display:block;width:100%;aspect-ratio:9/16;object-fit:contain;background:#071622}
-      .vcard figcaption{padding:10px 12px 14px;font-weight:700;line-height:1.5;font-size:.95rem}
-      @media(max-width:480px){.vcard figcaption{font-size:.85rem;padding:8px 10px 10px}}
-      .vdate{display:inline-block;margin-right:8px;padding:1px 8px;border-radius:12px;background:var(--pale);color:var(--teal-dark);font-size:.8rem}
-      .vcard .yt{position:relative;display:block;aspect-ratio:9/16;background:#071622;cursor:pointer}.vcard .yt img{display:block;width:100%;height:100%;object-fit:cover}.vcard .ytplay{position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:rgba(0,0,0,.62)}.vcard .ytplay::after{content:'';position:absolute;left:24px;top:18px;border-style:solid;border-width:13px 0 13px 22px;border-color:transparent transparent transparent #fff}.vcard .yt:hover .ytplay,.vcard .yt:focus-visible .ytplay{background:#c00}.vcard iframe{display:block;width:100%;aspect-ratio:9/16;border:0;background:#071622}
-    </style>
-    <div class="vgrid">
-<!-- VIDEOS:START -->
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/hMsAfX6Epi0" data-yt="hMsAfX6Epi0" target="_blank" rel="noopener" aria-label="播放影片：陳信聰：長期支持小黨"><img src="videos/media/1111-chenxincong.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">11/11</span>陳信聰：長期支持小黨</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/mMdd2dWBY5I" data-yt="mMdd2dWBY5I" target="_blank" rel="noopener" aria-label="播放影片：鄭弘儀：選舉制度對小黨非常不利"><img src="videos/media/1110-zhenghongyi.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">11/10</span>鄭弘儀：選舉制度對小黨非常不利</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/cSub0MGnQcY" data-yt="cSub0MGnQcY" target="_blank" rel="noopener" aria-label="播放影片：王婉諭主席陪游子昂掃市場"><img src="videos/media/1110-wwy-market.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">11/10</span>王婉諭主席陪游子昂掃市場</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/fVHP7fiJg1Q" data-yt="fVHP7fiJg1Q" target="_blank" rel="noopener" aria-label="播放影片：無家者聯繫會報：一年開一次，紀錄不給看"><img src="videos/media/1109-homeless.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">11/9</span>無家者聯繫會報：一年開一次，紀錄不給看</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/s3AdKFAP4Cw" data-yt="s3AdKFAP4Cw" target="_blank" rel="noopener" aria-label="播放影片：總圖玻璃帷幕鳥擊：縣府要貼防窗殺貼紙"><img src="videos/media/1108-library-birds.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">11/8</span>總圖玻璃帷幕鳥擊：縣府要貼防窗殺貼紙</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/4eBeR3N70DM" data-yt="4eBeR3N70DM" target="_blank" rel="noopener" aria-label="播放影片：海豐淹水追蹤：接海豐圳，時程還沒講"><img src="videos/media/1105-haifeng.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">11/5</span>海豐淹水追蹤：接海豐圳，時程還沒講</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/DsmAilh6KX4" data-yt="DsmAilh6KX4" target="_blank" rel="noopener" aria-label="播放影片：選得上嗎？2,193 和 2,330，差 137 票"><img src="videos/media/1101-chance.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">11/1</span>選得上嗎？2,193 和 2,330，差 137 票</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/k-Yr8OzHZE4" data-yt="k-Yr8OzHZE4" target="_blank" rel="noopener" aria-label="播放影片：北區市場消防：滅火器要用對（10/31 當時；消防局、公所 11/3 都已回覆）"><img src="videos/media/1031-market-fire.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">10/31</span>北區市場消防：滅火器要用對（10/31 當時；消防局、公所 11/3 都已回覆）</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/TLdz1eWXRHQ" data-yt="TLdz1eWXRHQ" target="_blank" rel="noopener" aria-label="播放影片：支持者借我的布條"><img src="videos/media/1029-banner.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">10/29</span>支持者借我的布條</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/Hd6wshXfZzQ" data-yt="Hd6wshXfZzQ" target="_blank" rel="noopener" aria-label="播放影片：代表會議事錄：補 A 漏 B（10/28 當時；11/4 已全部補齊）"><img src="videos/media/1028-minutes.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">10/28</span>代表會議事錄：補 A 漏 B（10/28 當時；11/4 已全部補齊）</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/-DGzjJBohuQ" data-yt="-DGzjJBohuQ" target="_blank" rel="noopener" aria-label="播放影片：號次抽籤：15 號"><img src="videos/media/1027-number15.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">10/27</span>號次抽籤：15 號</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/z26nuqBwemM" data-yt="z26nuqBwemM" target="_blank" rel="noopener" aria-label="播放影片：海豐淹水：三封回覆，水要排去哪？"><img src="videos/media/1021-haifeng.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">10/21</span>海豐淹水：三封回覆，水要排去哪？</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/5hvw6Pf2z5w" data-yt="5hvw6Pf2z5w" target="_blank" rel="noopener" aria-label="播放影片：65 歲免健保費，最痛的是中小企業"><img src="videos/media/1019-nhi.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">10/19</span>65 歲免健保費，最痛的是中小企業</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/zmeh8ngXMPc" data-yt="zmeh8ngXMPc" target="_blank" rel="noopener" aria-label="播放影片：早晚發面紙"><img src="videos/media/1007-tissue.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">10/7</span>早晚發面紙</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/hcW9VKxoQSk" data-yt="hcW9VKxoQSk" target="_blank" rel="noopener" aria-label="播放影片：看板上架"><img src="videos/media/1003-billboard.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">10/3</span>看板上架</figcaption>
-      </figure>
-      <figure class="vcard">
-        <video controls preload="none" playsinline poster="videos/media/0904-tw30s.jpg" src="videos/media/0904-tw30s.mp4"></video>
-        <figcaption><span class="vdate">9/22</span>台灣前進 MV 30 秒版</figcaption>
-      </figure>
-      <figure class="vcard">
-        <iframe src="https://www.youtube-nocookie.com/embed/HMBKxPsFWd8" title="2026 台灣前進完整版 MV（台灣綠黨 YouTube 頻道）" loading="lazy" style="display:block;width:100%;aspect-ratio:16/9;border:0;background:#071622" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        <figcaption><span class="vdate">9/22</span>2026 台灣前進完整版 MV（台灣綠黨 YouTube 頻道）</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/fymBPtRZ8rw" data-yt="fymBPtRZ8rw" target="_blank" rel="noopener" aria-label="播放影片：南高屏餐會：倉庫的故事"><img src="videos/media/0815-warehouse.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">8/16</span>南高屏餐會：倉庫的故事</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/mCfhoClao7k" data-yt="mCfhoClao7k" target="_blank" rel="noopener" aria-label="播放影片：千禧公園路燈修好了"><img src="videos/media/0809-lamp-fixed.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">8/10</span>千禧公園路燈修好了</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/bitnfpUzDSY" data-yt="bitnfpUzDSY" target="_blank" rel="noopener" aria-label="播放影片：千禧公園路燈疑似漏電"><img src="videos/media/0807-lamp.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">8/7</span>千禧公園路燈疑似漏電</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/hy6FJo7x68Y" data-yt="hy6FJo7x68Y" target="_blank" rel="noopener" aria-label="播放影片：火箭升空派對"><img src="videos/media/0801-rocket.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">8/1</span>火箭升空派對</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/o_LlKFvpQuQ" data-yt="o_LlKFvpQuQ" target="_blank" rel="noopener" aria-label="播放影片：食安修法"><img src="videos/media/0722-foodsafety.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">7/25</span>食安修法</figcaption>
-      </figure>
-      <figure class="vcard">
-        <a class="yt" href="https://www.youtube.com/shorts/ZAuE7b0iqsc" data-yt="ZAuE7b0iqsc" target="_blank" rel="noopener" aria-label="播放影片：夏日泡泡趴：掃街（路人與小朋友臉部已模糊）"><img src="videos/media/0718-bubble-street.jpg" alt="" loading="lazy" width="360" height="640"><span class="ytplay" aria-hidden="true"></span></a>
-        <figcaption><span class="vdate">7/18</span>夏日泡泡趴：掃街（路人與小朋友臉部已模糊）</figcaption>
-      </figure>
-<!-- VIDEOS:END -->
-    </div>
-  </div>
-</section>
-
 <!-- ======= SOCIAL EMBED ======= -->
 <section id="social" class="section">
   <div class="container">
@@ -1479,21 +1364,21 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
     <p class="section-sub">依事情找對應的窗口。</p>
     <div class="issues-grid">
       <div class="issue-card">
-        <div class="issue-icon">🍊</div>
+        <img class="role-logo" src="images/logo-goodwillfoods.png" alt="格外農品 GoodWill Foods 標誌" style="height:56px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>格外農品</h3>
         <p>產品、企業採購、講座邀約</p>
         <p>電話 0968-995339</p>
         <a href="https://www.goodwillfoods.com/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">格外農品官網 →</a>
       </div>
       <div class="issue-card">
-        <div class="issue-icon">🌾</div>
+        <img class="role-logo" src="images/logo-tfaa.png" alt="社團法人台灣食農創生發展協會標誌" style="height:64px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>日日好田協會</h3>
         <p>食農講座、企業 ESG 合作、地方創生</p>
         <p>電話 0910-802-201</p>
         <a href="https://www.farmylife.org.tw/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">日日好田官網 →</a>
       </div>
       <div class="issue-card">
-        <div class="issue-icon">🌿</div>
+        <img class="role-logo" src="images/logo-greenparty.jpg" alt="台灣綠黨標誌" style="height:72px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>綠黨與問政</h3>
         <p>陳情、地方公共事務、媒體採訪</p>
         <p>電話 0910-802-201</p>
@@ -1520,7 +1405,6 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
         <a href="/greens.html">綠黨與問政</a>
         <a href="#about">關於</a>
         <a href="/disclosure/">參選紀錄</a>
-        <a href="#videos">短影音</a>
         <a href="#media">新聞</a>
         <a href="#contact">聯絡</a>
         <a href="/privacy.html">隱私權政策</a>
