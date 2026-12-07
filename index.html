@@ -28,14 +28,16 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "@id": "https://ziangyou.tw/#person", "name": "游子昂", "url": "https://ziangyou.tw", "image": "https://ziangyou.tw/images/about-photo.jpg", "jobTitle": ["格外農品股份有限公司 共同創辦人暨執行長", "社團法人台灣食農創生發展協會 理事長", "台灣綠黨 中央評議委員"], "worksFor": [{"@type": "Organization", "name": "格外農品股份有限公司", "alternateName": "格外農品GoodWill Foods", "url": "https://www.goodwillfoods.com/", "sameAs": ["https://www.wikidata.org/wiki/Q141635606", "https://www.facebook.com/goodwillfoods", "https://www.instagram.com/goodwill.inc"]}, {"@type": "NGO", "name": "社團法人台灣食農創生發展協會", "alternateName": "日日好田 Farmy Life", "url": "https://www.farmylife.org.tw/", "sameAs": ["https://www.facebook.com/FarmyLife", "https://www.instagram.com/farmylifetw/"]}], "memberOf": {"@type": "PoliticalParty", "name": "台灣綠黨"}, "sameAs": ["https://www.facebook.com/GPZiAngYou", "https://www.instagram.com/ziang.you", "https://www.threads.net/@ziang.you", "https://www.youtube.com/@allenyu1789"], "description": "游子昂，格外農品共同創辦人暨執行長、台灣食農創生發展協會（日日好田 Farmy Life）理事長、台灣綠黨中央評議委員。2015 年開始收購格外品，做農產加工、食農教育，也持續追蹤地方的陳情案件。", "homeLocation": {"@type": "Place", "name": "屏東縣屏東市"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://ziangyou.tw/","name":"游子昂","alternateName":"游子昂｜格外農品・台灣食農創生發展協會・台灣綠黨","url":"https://ziangyou.tw/","inLanguage":"zh-TW"}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap"></noscript>
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     :root{--teal:#12A88A;--teal-text:#09604F;--teal-light:#1ECFAD;--teal-dark:#0C7A65;--gold:#EEC030;--dark:#071622;--dark-2:#0D2A38;--text:#1A2E28;--muted:#557A6E;--pale:#EAF5F1;--white:#fff;--border:#C8E8DF;--radius:12px;--shadow:0 4px 24px rgba(12,122,101,.12)}
     html{scroll-behavior:smooth;font-size:125%}
     body{font-family:'Noto Sans TC',sans-serif;color:var(--text);background:var(--white);line-height:1.7}
     a{color:inherit;text-decoration:none}
-    img{max-width:100%;display:block}
+    img{max-width:100%;height:auto;display:block}
     .container{max-width:1100px;margin:0 auto;padding:0 24px}
     .section{padding:80px 0}
     .section-title{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:var(--dark);margin-bottom:8px}
@@ -250,6 +252,12 @@
     align-items: flex-start;
     flex-wrap: wrap;
   }
+  .fb-static-card{display:flex;flex-direction:column;gap:10px;padding:28px;background:#fff;border:1.5px solid var(--border);border-radius:14px;text-decoration:none;color:var(--dark);max-width:500px;transition:border-color .2s,box-shadow .2s}
+  .fb-static-card:focus-visible{outline:3px solid #1877F2;outline-offset:3px}
+  .fb-static-card:hover{border-color:#1877F2;box-shadow:var(--shadow)}
+  .fb-static-card strong{font-size:1.15rem}
+  .fb-static-card span{color:var(--muted);line-height:1.7}
+  .fb-static-card .fb-static-btn{align-self:flex-start;background:#166FE5;color:#fff;font-weight:700;padding:8px 18px;border-radius:99px}
   .fb-embed-wrap {
     flex: 1 1 340px;
     min-width: 280px;
@@ -405,7 +413,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 <nav id="navbar">
   <div class="nav-inner">
     <div class="nav-logo">
-      <img src="images/about-photo.jpg" alt="">
+      <img width="120" height="180" src="images/about-photo-nav.webp" alt="">
       游子昂
     </div>
     <div class="nav-links">
@@ -447,7 +455,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
         </div>
       </div>
       <div class="hero-photo-wrap">
-        <img src="images/hero-photo.jpg" alt="游子昂">
+        <picture><source media="(max-width:768px)" srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"><img fetchpriority="high" width="680" height="1020" src="images/hero-photo.webp" alt="游子昂"></picture>
       </div>
     </div>
   </div>
@@ -465,21 +473,21 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
     <div class="issues-grid">
 
       <div class="issue-card">
-        <img class="role-logo" src="images/logo-goodwillfoods.png" alt="格外農品 GoodWill Foods 標誌" style="height:84px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
+        <img decoding="async" width="600" height="212" class="role-logo" src="images/logo-goodwillfoods.webp" alt="格外農品 GoodWill Foods 標誌" style="height:84px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>格外農品 共同創辦人暨執行長</h3>
         <p>2015 年成立，收購規格外的農產品做成果茶醬。2025 年 12 月登錄創櫃板，股票代號 7401。</p>
         <a href="#goodwillfoods" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">看格外農品的工作 →</a>
       </div>
 
       <div class="issue-card">
-        <div class="role-logo" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px;"><img src="images/logo-tfaa.png" alt="社團法人台灣食農創生發展協會標誌" style="height:96px;width:auto;display:block;" loading="lazy"><img src="images/logo-farmylife.png" alt="日日好田 Farmy Life 標誌" style="height:104px;width:auto;display:block;" loading="lazy"></div>
+        <div class="role-logo" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px;"><img decoding="async" width="462" height="220" src="images/logo-tfaa.webp" alt="社團法人台灣食農創生發展協會標誌" style="height:96px;width:auto;display:block;" loading="lazy"><img decoding="async" width="219" height="220" src="images/logo-farmylife.webp" alt="日日好田 Farmy Life 標誌" style="height:104px;width:auto;display:block;" loading="lazy"></div>
         <h3>台灣食農創生發展協會 理事長</h3>
         <p>協會對外品牌是「日日好田 Farmy Life」，做食農教育、企業 ESG 食農合作和地方創生。</p>
         <a href="#farmylife" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">看協會的工作 →</a>
       </div>
 
       <div class="issue-card">
-        <img class="role-logo" src="images/logo-greenparty.jpg" alt="台灣綠黨標誌" style="height:110px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
+        <img decoding="async" width="220" height="220" class="role-logo" src="images/logo-greenparty.webp" alt="台灣綠黨標誌" style="height:110px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>台灣綠黨 中央評議委員</h3>
         <p>2026 年代表台灣綠黨參選屏東市北區市民代表。選後以市民身分繼續追屏東的陳情案，案號和機關回覆整理在問政進度總表。</p>
         <a href="#greens" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">看綠黨與問政 →</a>
@@ -492,11 +500,11 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 <!-- ======= 格外農品 ======= -->
 <section id="goodwillfoods" class="section">
   <div class="container">
-    <img class="block-logo" src="images/logo-goodwillfoods.png" alt="格外農品 GoodWill Foods 標誌" style="height:84px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
+    <img decoding="async" width="600" height="212" class="block-logo" src="images/logo-goodwillfoods.webp" alt="格外農品 GoodWill Foods 標誌" style="height:84px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
     <div class="badge">格外農品</div>
     <h2 class="section-title">格外農品<span>共同創辦人暨執行長</span></h2>
     <p class="section-sub">格外農品 2015 年成立，收購外觀不符市場規格的農產品，加工成果茶醬，供應餐飲業和企業。</p>
-    <div class="photo-grid"><figure><a href="https://ubrand.udn.com/ubrand/index" target="_blank" rel="noopener"><img src="images/gw-lecture-changyi.jpg" alt="游子昂在聯合新聞網倡議家活動舞台上，與星展銀行（台灣）總經理林鑫川、台灣 6.0 希望工程創辦人沈芯菱同台對談" loading="lazy"><figcaption>受邀擔任講者｜倡議家｜聯合新聞網 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/pages/lectures?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-lecture-roche" target="_blank" rel="noopener"><img src="images/gw-lecture-roche.jpg" alt="游子昂在企業講座主講，投影片標題「格外品教我們的事」" loading="lazy"><figcaption>企業講座 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/pages/lectures?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-consulting" target="_blank" rel="noopener"><img src="images/gw-consulting-field.jpg" alt="兩位農友在鳳梨田裡採收的背影，遠方是山" loading="lazy"><figcaption>企業諮詢與輔導｜從產地訪視出發 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/products/zhenzuo-giftbox?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-zhenzuo-giftbox-multi" target="_blank" rel="noopener"><img src="images/gw-zhenzuo-giftbox-multi.jpg" alt="多盒格外農品珍作禮盒排列，中間一盒打開露出兩罐果茶醬" loading="lazy"><figcaption>珍作禮盒｜企業送禮 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/products/b2b-cooperation?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-b2b-tea" target="_blank" rel="noopener"><img src="images/gw-b2b-tea.jpg" alt="用營業用果茶醬調製的果茶，裝在玻璃壺與杯子裡" loading="lazy"><figcaption>營業用果茶醬｜餐飲調飲 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/products/4flavor-jam?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-pineapple-tea" target="_blank" rel="noopener"><img src="images/gw-pineapple-tea.jpg" alt="金鑽鳳梨果茶醬與一杯鳳梨果茶" loading="lazy"><figcaption>果茶醬 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/products/orange-peel-1?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-cleaner-set" target="_blank" rel="noopener"><img src="images/gw-cleaner-set.jpg" alt="格外農品橘皮植萃蔬果碗盤清潔劑與噴霧，旁邊是牛皮紙提袋" loading="lazy"><figcaption>橘皮植萃蔬果碗盤清潔劑 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/blogs/social-enterprise-csr/-%E7%95%B6%E5%B7%A5%E6%A5%AD%E5%BE%AA%E7%92%B0%E9%81%87%E4%B8%8A%E8%BE%B2%E7%94%A2%E5%BE%AA%E7%92%B0-%E4%B8%AD%E6%B2%B9%E7%B6%93%E9%8A%B7%E5%95%86%E7%A5%A5%E6%88%90%E8%A1%8C%E6%94%9C%E6%89%8B%E6%A0%BC%E5%A4%96%E8%BE%B2%E5%93%81-%E4%BB%A5%E4%B8%AD%E7%A7%8B%E7%A6%AE%E7%9B%92%E5%85%B1%E5%89%B5%E4%BC%81%E6%A5%AD%E6%B0%B8%E7%BA%8C%E6%96%B0%E5%85%B8%E7%AF%84-?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-esg-xiangcheng" target="_blank" rel="noopener"><img src="images/gw-esg-xiangcheng.jpg" alt="祥成行企業內訓與永續禮贈活動合照" loading="lazy"><figcaption>企業內訓與永續禮贈｜祥成行 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/blogs/podcast?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-podcast" target="_blank" rel="noopener"><img src="images/gw-podcast.jpg" alt="游子昂在錄音室錄製 Podcast《格外農品格來聊》" loading="lazy"><figcaption>Podcast《格外農品格來聊》 →</figcaption></a></figure></div>
+    <div class="photo-grid"><figure><a href="https://ubrand.udn.com/ubrand/index" target="_blank" rel="noopener"><img decoding="async" width="720" height="540" src="images/gw-lecture-changyi.webp" alt="游子昂在聯合新聞網倡議家活動舞台上，與星展銀行（台灣）總經理林鑫川、台灣 6.0 希望工程創辦人沈芯菱同台對談" loading="lazy"><figcaption>受邀擔任講者｜倡議家｜聯合新聞網 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/pages/lectures?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-lecture-roche" target="_blank" rel="noopener"><img decoding="async" width="720" height="540" src="images/gw-lecture-roche.webp" alt="游子昂在企業講座主講，投影片標題「格外品教我們的事」" loading="lazy"><figcaption>企業講座 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/pages/lectures?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-consulting" target="_blank" rel="noopener"><img decoding="async" width="720" height="482" src="images/gw-consulting-field.webp" alt="兩位農友在鳳梨田裡採收的背影，遠方是山" loading="lazy"><figcaption>企業諮詢與輔導｜從產地訪視出發 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/products/zhenzuo-giftbox?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-zhenzuo-giftbox-multi" target="_blank" rel="noopener"><img decoding="async" width="720" height="720" src="images/gw-zhenzuo-giftbox-multi.webp" alt="多盒格外農品珍作禮盒排列，中間一盒打開露出兩罐果茶醬" loading="lazy"><figcaption>珍作禮盒｜企業送禮 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/products/b2b-cooperation?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-b2b-tea" target="_blank" rel="noopener"><img decoding="async" width="720" height="518" src="images/gw-b2b-tea.webp" alt="用營業用果茶醬調製的果茶，裝在玻璃壺與杯子裡" loading="lazy"><figcaption>營業用果茶醬｜餐飲調飲 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/products/4flavor-jam?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-pineapple-tea" target="_blank" rel="noopener"><img decoding="async" width="720" height="480" src="images/gw-pineapple-tea.webp" alt="金鑽鳳梨果茶醬與一杯鳳梨果茶" loading="lazy"><figcaption>果茶醬 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/products/orange-peel-1?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-cleaner-set" target="_blank" rel="noopener"><img decoding="async" width="720" height="720" src="images/gw-cleaner-set.webp" alt="格外農品橘皮植萃蔬果碗盤清潔劑與噴霧，旁邊是牛皮紙提袋" loading="lazy"><figcaption>橘皮植萃蔬果碗盤清潔劑 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/blogs/social-enterprise-csr/-%E7%95%B6%E5%B7%A5%E6%A5%AD%E5%BE%AA%E7%92%B0%E9%81%87%E4%B8%8A%E8%BE%B2%E7%94%A2%E5%BE%AA%E7%92%B0-%E4%B8%AD%E6%B2%B9%E7%B6%93%E9%8A%B7%E5%95%86%E7%A5%A5%E6%88%90%E8%A1%8C%E6%94%9C%E6%89%8B%E6%A0%BC%E5%A4%96%E8%BE%B2%E5%93%81-%E4%BB%A5%E4%B8%AD%E7%A7%8B%E7%A6%AE%E7%9B%92%E5%85%B1%E5%89%B5%E4%BC%81%E6%A5%AD%E6%B0%B8%E7%BA%8C%E6%96%B0%E5%85%B8%E7%AF%84-?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-esg-xiangcheng" target="_blank" rel="noopener"><img decoding="async" width="720" height="540" src="images/gw-esg-xiangcheng.webp" alt="祥成行企業內訓與永續禮贈活動合照" loading="lazy"><figcaption>企業內訓與永續禮贈｜祥成行 →</figcaption></a></figure><figure><a href="https://www.goodwillfoods.com/blogs/podcast?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_gw-podcast" target="_blank" rel="noopener"><img decoding="async" width="720" height="541" src="images/gw-podcast.webp" alt="游子昂在錄音室錄製 Podcast《格外農品格來聊》" loading="lazy"><figcaption>Podcast《格外農品格來聊》 →</figcaption></a></figure></div>
 
     <ul style="margin:0 0 16px;padding-left:20px;font-size:.98rem;color:var(--text);line-height:1.7;"><li style="margin-bottom:6px;">2025 年 12 月登錄櫃買中心創櫃板，股票代號 7401，社會企業類第一號</li><li style="margin-bottom:6px;">Buying Power 社創良品連續 7 年入選</li><li style="margin-bottom:6px;">2019 英國 Great Taste Awards 一星、2019 環保署惜食典範獎、2023 1111 人力銀行幸福企業製造業金獎，2022 入圍國家永續發展獎</li><li style="margin-bottom:6px;">企業採購與 ESG 合作，服務過凱基人壽（原中國人壽）、王道銀行、星展銀行、台灣福祉科技、祥成行、台灣福興工業、Aesop、IPSA 等企業（<a href="https://www.goodwillfoods.com/pages/esg-cases?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site" target="_blank" rel="noopener">合作案例</a>）</li><li style="margin-bottom:6px;">通路與供應合作，曾合作過王品集團、全家便利商店（與金色三麥合作的永續商品全國上架）、主婦聯盟生活消費合作社等；產品外銷加拿大、香港、日本</li><li style="margin-bottom:6px;">主力產品：果茶醬（水果含量 70% 以上、不加膠）、營業用 2kg 果茶醬、珍作禮盒、橘皮植萃蔬果碗盤清潔劑</li><li style="margin-bottom:6px;">合作過聯合報《倡議+》、教育部青年發展署、尤努斯基金會、慈濟基金會</li><li style="margin-bottom:6px;">與共同創辦人林雅文累計受邀分享 371 場（截至 2026 年 12 月）；游子昂主持 Podcast《格外農品格來聊》、撰寫 CSR@天下專欄</li></ul>
     <p style="margin:0 0 14px;font-size:.95rem;color:var(--muted);">產品、企業採購、講座邀約：電話 0968-995339</p>
@@ -508,11 +516,11 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 <!-- ======= 台灣食農創生發展協會 ======= -->
 <section id="farmylife" class="section" style="background:var(--pale);">
   <div class="container">
-    <div class="block-logo" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px;"><img src="images/logo-tfaa.png" alt="社團法人台灣食農創生發展協會標誌" style="height:96px;width:auto;display:block;" loading="lazy"><img src="images/logo-farmylife.png" alt="日日好田 Farmy Life 標誌" style="height:104px;width:auto;display:block;" loading="lazy"></div>
+    <div class="block-logo" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px;"><img decoding="async" width="462" height="220" src="images/logo-tfaa.webp" alt="社團法人台灣食農創生發展協會標誌" style="height:96px;width:auto;display:block;" loading="lazy"><img decoding="async" width="219" height="220" src="images/logo-farmylife.webp" alt="日日好田 Farmy Life 標誌" style="height:104px;width:auto;display:block;" loading="lazy"></div>
     <div class="badge">台灣食農創生發展協會</div>
     <h2 class="section-title">台灣食農創生發展協會<span>理事長</span></h2>
     <p class="section-sub">社團法人台灣食農創生發展協會的對外品牌是「日日好田 Farmy Life」。我從 2022 年起擔任理事長。</p>
-    <div class="photo-grid"><figure><a href="https://www.farmylife.org.tw/services?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-lecture-founder" target="_blank" rel="noopener"><img src="images/fl-lecture-founder.jpg" alt="游子昂在企業食農永續講座拿麥克風主講" loading="lazy"><figcaption>企業食農永續講座 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/qishan-banana-farmer-experience-natural-farming-diy?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_farmylife-tour-group" target="_blank" rel="noopener"><img src="images/farmylife-tour-group.jpg" alt="2025 年農業部永續農遊踩線團成員在高雄旗山香蕉園大合照" loading="lazy"><figcaption>2025 農業部永續農遊踩線團｜高雄旗山・台青蕉香蕉體驗 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/market?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-market-weiwuying" target="_blank" rel="noopener"><img src="images/fl-market-weiwuying.jpg" alt="協會團隊在高雄衛武營市集攤位前合影，桌上擺滿農產品" loading="lazy"><figcaption>市集｜高雄衛武營（2025） →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/market?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-market-kaohsiung-expo" target="_blank" rel="noopener"><img src="images/fl-market-kaohsiung-expo.jpg" alt="高雄展覽館南嶼風旅活動的協會攤位，桌上擺著農產品與「臺灣南部農業旅遊」立牌" loading="lazy"><figcaption>市集｜高雄展覽館「南嶼風旅」（2025） →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/market?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-market-fengtai" target="_blank" rel="noopener"><img src="images/fl-market-fengtai.jpg" alt="豐泰文教基金會 ESG 家庭日市集的日日好田攤位" loading="lazy"><figcaption>市集｜豐泰 ESG 家庭日（2025） →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/qishan-sugar-factory-banana-full-utilization-diy-feast?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-tour-qishan-sugar" target="_blank" rel="noopener"><img src="images/fl-tour-qishan-sugar.jpg" alt="遊客在高雄旗山百年糖廠的紅磚建築旁跟著導覽" loading="lazy"><figcaption>產地走訪｜高雄旗山百年糖廠 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/tainan-xinhua-old-street-guided-tour-social-enterprise?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-tour-xinhua" target="_blank" rel="noopener"><img src="images/fl-tour-xinhua.jpg" alt="台南新化老街的百年街屋立面與藍天" loading="lazy"><figcaption>產地走訪｜台南新化百年街區 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/tainan-danei-avocado-farm-to-table-experience?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-tour-avocado" target="_blank" rel="noopener"><img src="images/fl-tour-avocado.v2.jpg" alt="三位農友在果樹下手捧酪梨" loading="lazy"><figcaption>產地走訪｜台南大內左岸幸福莊園 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/feng-yuan-goat-farm-diy-fun-tour?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-tour-goat" target="_blank" rel="noopener"><img src="images/fl-tour-goat.jpg" alt="彰化田尾豐園羊牧場的羊群從欄杆探頭" loading="lazy"><figcaption>親子遊程｜彰化田尾豐園羊牧場 →</figcaption></a></figure></div>
+    <div class="photo-grid"><figure><a href="https://www.farmylife.org.tw/services?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-lecture-founder" target="_blank" rel="noopener"><img decoding="async" width="720" height="422" src="images/fl-lecture-founder.webp" alt="游子昂在企業食農永續講座拿麥克風主講" loading="lazy"><figcaption>企業食農永續講座 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/qishan-banana-farmer-experience-natural-farming-diy?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_farmylife-tour-group" target="_blank" rel="noopener"><img decoding="async" width="720" height="479" src="images/farmylife-tour-group.webp" alt="2025 年農業部永續農遊踩線團成員在高雄旗山香蕉園大合照" loading="lazy"><figcaption>2025 農業部永續農遊踩線團｜高雄旗山・台青蕉香蕉體驗 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/market?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-market-weiwuying" target="_blank" rel="noopener"><img decoding="async" width="720" height="540" src="images/fl-market-weiwuying.webp" alt="協會團隊在高雄衛武營市集攤位前合影，桌上擺滿農產品" loading="lazy"><figcaption>市集｜高雄衛武營（2025） →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/market?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-market-kaohsiung-expo" target="_blank" rel="noopener"><img decoding="async" width="720" height="540" src="images/fl-market-kaohsiung-expo.webp" alt="高雄展覽館南嶼風旅活動的協會攤位，桌上擺著農產品與「臺灣南部農業旅遊」立牌" loading="lazy"><figcaption>市集｜高雄展覽館「南嶼風旅」（2025） →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/market?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-market-fengtai" target="_blank" rel="noopener"><img decoding="async" width="720" height="540" src="images/fl-market-fengtai.webp" alt="豐泰文教基金會 ESG 家庭日市集的日日好田攤位" loading="lazy"><figcaption>市集｜豐泰 ESG 家庭日（2025） →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/qishan-sugar-factory-banana-full-utilization-diy-feast?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-tour-qishan-sugar" target="_blank" rel="noopener"><img decoding="async" width="720" height="480" src="images/fl-tour-qishan-sugar.webp" alt="遊客在高雄旗山百年糖廠的紅磚建築旁跟著導覽" loading="lazy"><figcaption>產地走訪｜高雄旗山百年糖廠 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/tainan-xinhua-old-street-guided-tour-social-enterprise?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-tour-xinhua" target="_blank" rel="noopener"><img decoding="async" width="720" height="540" src="images/fl-tour-xinhua.webp" alt="台南新化老街的百年街屋立面與藍天" loading="lazy"><figcaption>產地走訪｜台南新化百年街區 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/tainan-danei-avocado-farm-to-table-experience?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-tour-avocado" target="_blank" rel="noopener"><img decoding="async" width="720" height="540" src="images/fl-tour-avocado.v2.webp" alt="三位農友在果樹下手捧酪梨" loading="lazy"><figcaption>產地走訪｜台南大內左岸幸福莊園 →</figcaption></a></figure><figure><a href="https://www.farmylife.org.tw/feng-yuan-goat-farm-diy-fun-tour?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site&utm_content=wall_fl-tour-goat" target="_blank" rel="noopener"><img decoding="async" width="720" height="466" src="images/fl-tour-goat.webp" alt="彰化田尾豐園羊牧場的羊群從欄杆探頭" loading="lazy"><figcaption>親子遊程｜彰化田尾豐園羊牧場 →</figcaption></a></figure></div>
 
     <h3 style="font-size:1.05rem;font-weight:800;color:var(--dark);margin:18px 0 8px;">協會資歷</h3><ul style="margin:0 0 16px;padding-left:20px;font-size:.98rem;color:var(--text);line-height:1.7;"><li style="margin-bottom:6px;">2022 年 12 月成立，內政部立案的全國社團法人</li><li style="margin-bottom:6px;">經濟部社會創新平台登錄的社會創新組織，也是 Buying Power 社會創新採購型錄商家</li><li style="margin-bottom:6px;">登錄台灣地方創生基金會</li><li style="margin-bottom:6px;">國發會地方創生利他行動 168 計畫執行單位</li><li style="margin-bottom:6px;">勞動部多元就業開發方案執行單位（2025-2026 年）</li></ul><h3 style="font-size:1.05rem;font-weight:800;color:var(--dark);margin:18px 0 8px;">在做的事</h3><ul style="margin:0 0 16px;padding-left:20px;font-size:.98rem;color:var(--text);line-height:1.7;"><li style="margin-bottom:6px;">食農教育講座與產地走訪規劃</li><li style="margin-bottom:6px;">企業 ESG 食農合作專案執行</li><li style="margin-bottom:6px;">日日好田市集與台灣優質農產品銷售</li></ul><h3 style="font-size:1.05rem;font-weight:800;color:var(--dark);margin:18px 0 8px;">協會特色</h3><ul style="margin:0 0 16px;padding-left:20px;font-size:.98rem;color:var(--text);line-height:1.7;"><li style="margin-bottom:6px;">企業 ESG「故鄉回饋制度」：員工票選故鄉，企業預算變成在地採購與產地走訪</li><li style="margin-bottom:6px;">「1+1 講座」：企業場之外，再到員工故鄉辦一場食農教育</li><li style="margin-bottom:6px;">7 位跨領域講師群；全台產地走訪遊程，從花蓮賞鯨、彰化羊牧場到台南、高雄產地</li></ul><h3 style="font-size:1.05rem;font-weight:800;color:var(--dark);margin:18px 0 8px;">亮點執行案例</h3><ul style="margin:0 0 16px;padding-left:20px;font-size:.98rem;color:var(--text);line-height:1.7;"><li style="margin-bottom:6px;">農業部農村發展及水土保持署 踩線團（2025 年 11 月，高雄旗山永續農遊）</li><li style="margin-bottom:6px;">北高雄家扶中心 親子食農活動（2026 年 7 月，台南官田產地走訪）</li></ul>
     <p style="margin:0 0 14px;font-size:.95rem;color:var(--muted);">食農講座、企業 ESG 合作、地方創生：電話 0910-802-201</p>
@@ -524,11 +532,11 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 <!-- ======= 綠黨與問政 ======= -->
 <section id="greens" class="section">
   <div class="container">
-    <img class="block-logo" src="images/logo-greenparty.jpg" alt="台灣綠黨標誌" style="height:110px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
+    <img decoding="async" width="220" height="220" class="block-logo" src="images/logo-greenparty.webp" alt="台灣綠黨標誌" style="height:110px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
     <div class="badge">綠黨與問政</div>
     <h2 class="section-title">台灣綠黨<span>中央評議委員</span></h2>
     <p class="section-sub">2012–2014 年任台灣綠黨高雄支黨部召集人，2014–2015 年任台南支黨部評議委員會主任委員。2026 年代表台灣綠黨參選屏東市北區市民代表，沒有當選；選後以市民身分繼續追屏東的陳情案。</p>
-    <div class="photo-grid"><figure><img src="images/mv0731-huddle.jpg" alt="游子昂與台灣前進陣線夥伴合影" loading="lazy"><figcaption>台灣前進陣線夥伴</figcaption></figure><figure><img src="images/mv0731-lineup.jpg" alt="台灣前進陣線參選人團體合影" loading="lazy"><figcaption>2026 參選</figcaption></figure><figure><img src="images/image-11.jpg" alt="游子昂與四黨召集人合照" loading="lazy"><figcaption>四黨召集人合照</figcaption></figure></div>
+    <div class="photo-grid"><figure><img decoding="async" width="720" height="540" src="images/mv0731-huddle.webp" alt="游子昂與台灣前進陣線夥伴合影" loading="lazy"><figcaption>台灣前進陣線夥伴</figcaption></figure><figure><img decoding="async" width="720" height="540" src="images/mv0731-lineup.webp" alt="台灣前進陣線參選人團體合影" loading="lazy"><figcaption>2026 參選</figcaption></figure><figure><img decoding="async" width="720" height="479" src="images/image-11.webp" alt="游子昂與四黨召集人合照" loading="lazy"><figcaption>四黨召集人合照</figcaption></figure></div>
 
     <p style="margin:0 0 14px;font-size:.95rem;color:var(--muted);">陳情與地方公共事務：電話 0910-802-201</p>
     <a href="/greens.html" class="btn btn-primary" style="margin:0 18px 8px 0;">主張、問政進度與屏東好查 →</a>
@@ -702,7 +710,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1212-goodthings.jpg" alt="「人生一定要做的一件好事」活動主視覺：彩色緞帶與兩位奔跑的年輕人，深藍底白字手寫標題" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="360" src="images/media-1212-goodthings.webp" alt="「人生一定要做的一件好事」活動主視覺：彩色緞帶與兩位奔跑的年輕人，深藍底白字手寫標題" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">慈濟基金會 青年公益實踐計畫・2026.12.12</div>
@@ -714,7 +722,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1130-ic975.jpg" alt="IC之音《春風華語．聚焦台灣》節目主視覺：主持人沈春華與台灣地圖" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="378" src="images/media-1130-ic975.webp" alt="IC之音《春風華語．聚焦台灣》節目主視覺：主持人沈春華與台灣地圖" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">IC之音竹科廣播《春風華語．聚焦台灣》・2026.11.30</div>
@@ -726,7 +734,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-16814906.png" alt="經濟部社創月報" style="width:100%;height:100%;object-fit:cover;object-position:center 0%;">
+          <img decoding="async" loading="lazy" width="596" height="558" src="images/media-store-16814906.webp" alt="經濟部社創月報" style="width:100%;height:100%;object-fit:cover;object-position:center 0%;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">經濟部社創月報・2026.03</div>
@@ -738,7 +746,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-16458989.jpg" alt="格外農品登錄創櫃板" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="623" height="350" src="images/media-store-16458989.webp" alt="格外農品登錄創櫃板" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">三立iNEWS・2025.12</div>
@@ -750,7 +758,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1223-moneydj-logo.jpg" alt="格外農品標誌" style="width:100%;height:100%;object-fit:contain;background:#fff;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1223-moneydj-logo.webp" alt="格外農品標誌" style="width:100%;height:100%;object-fit:contain;background:#fff;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">MoneyDJ理財網・2025.12</div>
@@ -762,7 +770,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-16173273.jpg" alt="大誌雜誌" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="453" src="images/media-store-16173273.webp" alt="大誌雜誌" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">大誌雜誌・2025.11</div>
@@ -774,7 +782,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-14170969.png" alt="全家便利商店循環食品" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="590" src="images/media-store-14170969.webp" alt="全家便利商店循環食品" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">聯合報・2024.10</div>
@@ -786,7 +794,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-13402945.jpg" alt="新加坡Prime Supermarket臺灣好食日" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="600" height="400" src="images/media-store-13402945.webp" alt="新加坡Prime Supermarket臺灣好食日" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">大紀元・2024.06</div>
@@ -797,7 +805,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
       </div>
 
       <div class="media-card">
-        <div class="media-thumb" style="padding:0;overflow:hidden;"><img src="images/media-store-13402931.png" alt="遠傳 Buying Power 採購獎勵" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="media-thumb" style="padding:0;overflow:hidden;"><img decoding="async" loading="lazy" width="720" height="480" src="images/media-store-13402931.webp" alt="遠傳 Buying Power 採購獎勵" style="width:100%;height:100%;object-fit:cover;"></div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">遠傳／科技世代・2023.12</div>
           <h4>遠傳榮獲經濟部Buying Power採購獎勵，攜手社創落實責任採購</h4>
@@ -808,7 +816,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/三立.webp" alt="三立iNEWS" style="width:100%;height:100%;object-fit:cover;">
+          <img loading="lazy" decoding="async" width="720" height="405" src="images/media-sanli.webp" alt="三立iNEWS" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">三立iNEWS・2023.09</div>
@@ -820,7 +828,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-11524706.jpg" alt="芝加哥華夏超市臺灣好食日" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="600" height="400" src="images/media-store-11524706.webp" alt="芝加哥華夏超市臺灣好食日" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">大紀元・2023.08</div>
@@ -832,7 +840,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-13473159.png" alt="媒事來哈啦" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-store-13473159.webp" alt="媒事來哈啦" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">媒事來哈啦・2023.02</div>
@@ -844,7 +852,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-yt-FBluwaSkWVs.jpg" alt="用加工翻轉格外農品 X 莊敬工家" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="480" height="360" src="images/media-yt-FBluwaSkWVs.webp" alt="用加工翻轉格外農品 X 莊敬工家" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">食農教育合作</div>
@@ -855,7 +863,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
       </div>
 
       <div class="media-card">
-        <div class="media-thumb" style="padding:0;overflow:hidden;"><img src="images/media-store-8751753.jpg" alt="AEON 台灣食品節推廣活動" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="media-thumb" style="padding:0;overflow:hidden;"><img decoding="async" loading="lazy" width="720" height="540" src="images/media-store-8751753.webp" alt="AEON 台灣食品節推廣活動" style="width:100%;height:100%;object-fit:cover;"></div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">AEON永旺（香港）・2022.06</div>
           <h4>AEON「台灣食品節」及「均一價」推廣活動</h4>
@@ -865,7 +873,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
       </div>
 
       <div class="media-card">
-        <div class="media-thumb" style="padding:0;overflow:hidden;"><img src="images/media-store-8425583.png" alt="經濟部中小企業處亮點案例 格外農品" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="media-thumb" style="padding:0;overflow:hidden;"><img decoding="async" loading="lazy" width="720" height="480" src="images/media-store-8425583.webp" alt="經濟部中小企業處亮點案例 格外農品" style="width:100%;height:100%;object-fit:cover;"></div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">經濟部中小企業處・2022.03</div>
           <h4>創育加速卓越服務網亮點案例：格外農品股份有限公司</h4>
@@ -876,7 +884,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-yt-GUdAJN15T9w.jpg" alt="灃食公益飲食教育講座" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="480" height="360" src="images/media-yt-GUdAJN15T9w.webp" alt="灃食公益飲食教育講座" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">灃食公益基金會</div>
@@ -888,7 +896,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-yt-cKjnKcCKve8.jpg" alt="CNA Insider Food Wasted" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="480" height="360" src="images/media-yt-cKjnKcCKve8.webp" alt="CNA Insider Food Wasted" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">CNA Insider（新加坡）・2021.03</div>
@@ -900,7 +908,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-7423113.png" alt="康健雜誌報導真水果氣泡麥汁" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="432" src="images/media-store-7423113.webp" alt="康健雜誌報導真水果氣泡麥汁" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">康健雜誌</div>
@@ -912,7 +920,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-yt-w0G-CHSXSks.jpg" alt="力世代職涯講座 游子昂" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="480" height="360" src="images/media-yt-w0G-CHSXSks.webp" alt="力世代職涯講座 游子昂" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">力世代職涯講座・2020.10</div>
@@ -924,7 +932,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-yt-56qJV78GBXc.jpg" alt="地球期中考 未來啟點" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="480" height="360" src="images/media-yt-56qJV78GBXc.webp" alt="地球期中考 未來啟點" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">聯合報 倡議家・2020.05</div>
@@ -935,7 +943,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
       </div>
 
       <div class="media-card">
-        <div class="media-thumb" style="padding:0;overflow:hidden;"><img src="images/media-store-8600868.png" alt="聯合報 星展亞洲社企挑戰賽 台灣12家進百大" style="width:100%;height:100%;object-fit:contain;background:#fff;"></div>
+        <div class="media-thumb" style="padding:0;overflow:hidden;"><img decoding="async" loading="lazy" width="643" height="311" src="images/media-store-8600868.webp" alt="聯合報 星展亞洲社企挑戰賽 台灣12家進百大" style="width:100%;height:100%;object-fit:contain;background:#fff;"></div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">聯合報・2018.06</div>
           <h4>星展亞洲社企挑戰賽 台灣12家進百大</h4>
@@ -946,7 +954,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-yt-jBufiVNzqRM.jpg" alt="USR x SIG 台日跨校交流 ISE talks" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="480" height="360" src="images/media-yt-jBufiVNzqRM.webp" alt="USR x SIG 台日跨校交流 ISE talks" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">社企流 SIG・2018</div>
@@ -957,7 +965,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
       </div>
 
       <div class="media-card">
-        <div class="media-thumb" style="padding:0;overflow:hidden;"><img src="images/media-store-8600981.png" alt="TEDxLoveRiver 專訪格外農品" style="width:100%;height:100%;object-fit:cover;object-position:center 0%;"></div>
+        <div class="media-thumb" style="padding:0;overflow:hidden;"><img decoding="async" loading="lazy" width="610" height="410" src="images/media-store-8600981.webp" alt="TEDxLoveRiver 專訪格外農品" style="width:100%;height:100%;object-fit:cover;object-position:center 0%;"></div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">TEDxLoveRiver・2016.09</div>
           <h4>一罐果醬，一貫堅持！專訪【格外農品】</h4>
@@ -968,7 +976,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-yt-_WSwkV9P9Fw.jpg" alt="新農知能的反轉浪潮" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="480" height="360" src="images/media-yt-_WSwkV9P9Fw.webp" alt="新農知能的反轉浪潮" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">食農教育講座・2016</div>
@@ -980,7 +988,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-14567018.png" alt="客家台農產NG不NG" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="450" src="images/media-store-14567018.webp" alt="客家台農產NG不NG" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">客家電視台</div>
@@ -992,7 +1000,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-store-13473168.png" alt="CNA新加坡報導" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-store-13473168.webp" alt="CNA新加坡報導" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gw">格外農品</span><div class="media-source">CNA Singapore</div>
@@ -1016,7 +1024,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1128-maygoddejia-tw-forward-result.jpg" alt="媒角抵加 News 2026 年 11 月 28 日報導配圖（時代力量提供）：時代力量黨主席王婉諭持麥克風發言，台灣前進陣線四黨代表並坐，背景布條寫「四黨團結 台灣前進」" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1128-maygoddejia-tw-forward-result.webp" alt="媒角抵加 News 2026 年 11 月 28 日報導配圖（時代力量提供）：時代力量黨主席王婉諭持麥克風發言，台灣前進陣線四黨代表並坐，背景布條寫「四黨團結 台灣前進」" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">媒角抵加 News（蕃新聞轉載）・2026.11.28</div>
@@ -1028,7 +1036,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1121-newtalk-tw-forward-week.jpg" alt="Newtalk 新聞 2026 年 11 月 21 日報導：倒數黃金週一次看全台台灣前進候選人要做些什麼（下），左為報導中游子昂 15 號候選人卡" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1121-newtalk-tw-forward-week.webp" alt="Newtalk 新聞 2026 年 11 月 21 日報導：倒數黃金週一次看全台台灣前進候選人要做些什麼（下），左為報導中游子昂 15 號候選人卡" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">Newtalk 新聞・2026.11.21</div>
@@ -1040,7 +1048,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1121-ftnn-pingtung-city.jpg" alt="FTNN 新聞網 2026 年 11 月 21 日特稿標題：觀察／瞄準屏東市 75 年藍天！民進黨整合輔選、押寶新世代梁育慈挑戰地方政治版圖" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1121-ftnn-pingtung-city.webp" alt="FTNN 新聞網 2026 年 11 月 21 日特稿標題：觀察／瞄準屏東市 75 年藍天！民進黨整合輔選、押寶新世代梁育慈挑戰地方政治版圖" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">FTNN 新聞網・2026.11.21</div>
@@ -1052,7 +1060,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1111-morenews-followup.jpg" alt="墨新聞追蹤報導封面：11 月 6 日王婉諭主席與游子昂在勝利星村聽業者反映，右為西市場，標題「屏東創生成效誰交代？」" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1111-morenews-followup.webp" alt="墨新聞追蹤報導封面：11 月 6 日王婉諭主席與游子昂在勝利星村聽業者反映，右為西市場，標題「屏東創生成效誰交代？」" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">墨新聞・2026.11.11</div>
@@ -1064,7 +1072,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1108-morenews-tourism.jpg" alt="王婉諭主席與游子昂在勝利星村一帶並肩掃街，墨新聞報導照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1108-morenews-tourism.webp" alt="王婉諭主席與游子昂在勝利星村一帶並肩掃街，墨新聞報導照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">墨新聞・2026.11.08</div>
@@ -1076,7 +1084,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1106-morenews-third-force.jpg" alt="王婉諭主席與于仙玲、薛兆基、游子昂在楠梓莒光市場合影，墨新聞報導照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1106-morenews-third-force.webp" alt="王婉諭主席與于仙玲、薛兆基、游子昂在楠梓莒光市場合影，墨新聞報導照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">墨新聞・2026.11.06</div>
@@ -1088,7 +1096,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1106-udn-third-force.jpg" alt="王婉諭主席與台灣前進陣線候選人、支持者在高雄市場外合影，聯合新聞網報導照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1106-udn-third-force.webp" alt="王婉諭主席與台灣前進陣線候選人、支持者在高雄市場外合影，聯合新聞網報導照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">聯合新聞網・2026.11.06</div>
@@ -1100,7 +1108,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1106-storm-third-force.jpg" alt="王婉諭主席與于仙玲、薛兆基、游子昂在高雄市場跨區合體拜票，風傳媒報導照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="680" height="600" src="images/media-1106-storm-third-force.webp" alt="王婉諭主席與于仙玲、薛兆基、游子昂在高雄市場跨區合體拜票，風傳媒報導照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">風傳媒・2026.11.06</div>
@@ -1112,7 +1120,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1106-kaopingtimes-third-force.jpg" alt="于仙玲、王婉諭、薛兆基、游子昂四人在市場比讚合影，新高屏時報報導照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1106-kaopingtimes-third-force.webp" alt="于仙玲、王婉諭、薛兆基、游子昂四人在市場比讚合影，新高屏時報報導照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">新高屏時報・2026.11.06</div>
@@ -1124,7 +1132,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1106-taiwanreports-third-force.jpg" alt="王婉諭主席與薛兆基在市場攤位前比讚，臺灣導報報導照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="410" height="415" src="images/media-1106-taiwanreports-third-force.webp" alt="王婉諭主席與薛兆基在市場攤位前比讚，臺灣導報報導照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">臺灣導報・2026.11.06</div>
@@ -1136,7 +1144,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1106-newtalk-third-force.jpg" alt="王婉諭主席陪薛兆基、于仙玲、游子昂在楠梓莒光市場拜票合影，新頭殼報導照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="480" height="425" src="images/media-1106-newtalk-third-force.webp" alt="王婉諭主席陪薛兆基、于仙玲、游子昂在楠梓莒光市場拜票合影，新頭殼報導照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">新頭殼 Newtalk・2026.11.06</div>
@@ -1148,7 +1156,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1106-pingtungtimes-third-force.jpg" alt="于仙玲、王婉諭、薛兆基、游子昂四人在市場比讚合影，屏東時報報導照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="405" src="images/media-1106-pingtungtimes-third-force.webp" alt="于仙玲、王婉諭、薛兆基、游子昂四人在市場比讚合影，屏東時報報導照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">屏東時報・2026.11.06</div>
@@ -1160,7 +1168,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1018-morenews-haifeng.jpg" alt="屏東市海豐一帶道路積淹水，墨新聞報導配圖（游子昂提供）" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="540" src="images/media-1018-morenews-haifeng.webp" alt="屏東市海豐一帶道路積淹水，墨新聞報導配圖（游子昂提供）" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">墨新聞・2026.10.18</div>
@@ -1172,7 +1180,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1017-morenews-v2.jpg" alt="墨新聞〈四黨結盟戰力是否提升？〉更新後封面「誰能代表第三勢力？誰能走進議會？」，台灣前進三位候選人，右為游子昂" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="406" src="images/media-1017-morenews-v2.webp" alt="墨新聞〈四黨結盟戰力是否提升？〉更新後封面「誰能代表第三勢力？誰能走進議會？」，台灣前進三位候選人，右為游子昂" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">墨新聞・2026.10.17</div>
@@ -1184,7 +1192,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1011-twreporter.jpg" alt="報導者〈小黨生存空間最新實驗〉配圖，台灣前進活動舞台" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="479" src="images/media-1011-twreporter.webp" alt="報導者〈小黨生存空間最新實驗〉配圖，台灣前進活動舞台" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">報導者・2026.10.11</div>
@@ -1196,7 +1204,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-1012-morenews.jpg" alt="游子昂在屏東市北區中正路與瑞光路口的競選看板" style="width:100%;height:100%;object-fit:cover;object-position:center 3%;">
+          <img decoding="async" loading="lazy" width="583" height="1100" src="images/media-1012-morenews.webp" alt="游子昂在屏東市北區中正路與瑞光路口的競選看板" style="width:100%;height:100%;object-fit:cover;object-position:center 3%;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">墨新聞・2026.10.12</div>
@@ -1208,7 +1216,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-0815-onstage.jpg" alt="游子昂在南高屏聯合募款餐會上台自我介紹" style="width:100%;height:100%;object-fit:cover;object-position:center 42%;">
+          <img decoding="async" loading="lazy" width="720" height="1280" src="images/media-0815-onstage.webp" alt="游子昂在南高屏聯合募款餐會上台自我介紹" style="width:100%;height:100%;object-fit:cover;object-position:center 42%;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">自由時報・2026.08.15</div>
@@ -1220,7 +1228,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-0815-flagwave.jpg" alt="游子昂在台灣前進陣線餐會揮舞戰旗" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="479" src="images/media-0815-flagwave.webp" alt="游子昂在台灣前進陣線餐會揮舞戰旗" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">新高屏時報・2026.08.15</div>
@@ -1232,7 +1240,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-0722-ftnn.jpg" alt="FTNN新聞網食安法修法報導配圖：食用油與黃豆" style="width:100%;height:100%;object-fit:cover;background:#fff;">
+          <img decoding="async" loading="lazy" width="660" height="371" src="images/media-0722-ftnn.webp" alt="FTNN新聞網食安法修法報導配圖：食用油與黃豆" style="width:100%;height:100%;object-fit:cover;background:#fff;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">FTNN新聞網・2026.07.22</div>
@@ -1244,7 +1252,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-linetoday.jpg" alt="LINE TODAY報導" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;">
+          <img decoding="async" loading="lazy" width="720" height="539" src="images/media-linetoday.webp" alt="LINE TODAY報導" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">LINE TODAY・2026.06.14</div>
@@ -1256,7 +1264,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-newtalk.jpg" alt="Newtalk新聞報導" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="449" src="images/media-newtalk.webp" alt="Newtalk新聞報導" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">Newtalk新聞・2026.06.14</div>
@@ -1268,7 +1276,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/image-9.jpg" alt="FTNN現場照片" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="600" height="338" src="images/image-9.webp" alt="FTNN現場照片" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">FTNN新聞網・2026.06.13</div>
@@ -1280,7 +1288,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/media-ltn-frontline.jpg" alt="自由時報跨黨派聯合造勢" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="540" src="images/media-ltn-frontline.webp" alt="自由時報跨黨派聯合造勢" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">自由時報・2026.06.13</div>
@@ -1292,7 +1300,7 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
 
       <div class="media-card">
         <div class="media-thumb" style="padding:0;overflow:hidden;">
-          <img src="images/image-10.jpg" alt="台灣前進陣線成立" style="width:100%;height:100%;object-fit:cover;">
+          <img decoding="async" loading="lazy" width="720" height="392" src="images/image-10.webp" alt="台灣前進陣線成立" style="width:100%;height:100%;object-fit:cover;">
         </div>
         <div class="media-body">
           <span class="media-tag mt-gp">綠黨與問政</span><div class="media-source">台灣前進陣線・2026.06.13</div>
@@ -1314,15 +1322,14 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
     <h2 class="section-title">追蹤<span>游子昂</span></h2>
     <p class="section-sub">最新動態與陳情追蹤，歡迎追蹤各社群平台。</p>
     <div class="social-embed-layout">
-      <!-- Facebook Page iframe embed -->
+      <!-- Facebook 粉專靜態卡片（取代 iframe 嵌入以加快載入）-->
       <div class="fb-embed-wrap">
-        <iframe
-          src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FGPZiAngYou%2F&tabs=timeline&width=500&height=600&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true"
-          width="500" height="600"
-          style="border:none;overflow:hidden;width:100%;max-width:500px;display:block;"
-          scrolling="no" frameborder="0" allowfullscreen="true"
-          allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
-        </iframe>
+        <a href="https://www.facebook.com/GPZiAngYou/" target="_blank" rel="noopener" class="fb-static-card" aria-label="前往游子昂 Facebook 粉絲專頁（另開新分頁）">
+          <svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><path fill="#1877F2" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.5h-2.8V24C19.62 23.1 24 18.1 24 12.07"/></svg>
+          <strong>游子昂 Facebook 粉絲專頁</strong>
+          <span>最新動態、陳情進度與活動照片都在粉專更新。</span>
+          <span class="fb-static-btn">前往粉專 →</span>
+        </a>
       </div>
       <!-- Other social links -->
       <div class="social-links-col">
@@ -1397,21 +1404,21 @@ src="https://www.facebook.com/tr?id=1782786306235550&ev=PageView&noscript=1"
     <p class="section-sub">依事情找對應的窗口。</p>
     <div class="issues-grid">
       <div class="issue-card">
-        <img class="role-logo" src="images/logo-goodwillfoods.png" alt="格外農品 GoodWill Foods 標誌" style="height:84px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
+        <img decoding="async" width="600" height="212" class="role-logo" src="images/logo-goodwillfoods.webp" alt="格外農品 GoodWill Foods 標誌" style="height:84px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>格外農品</h3>
         <p>產品、企業採購、講座邀約</p>
         <p>電話 0968-995339</p>
         <a href="https://www.goodwillfoods.com/?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">格外農品官網 →</a>
       </div>
       <div class="issue-card">
-        <div class="role-logo" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px;"><img src="images/logo-tfaa.png" alt="社團法人台灣食農創生發展協會標誌" style="height:96px;width:auto;display:block;" loading="lazy"><img src="images/logo-farmylife.png" alt="日日好田 Farmy Life 標誌" style="height:104px;width:auto;display:block;" loading="lazy"></div>
+        <div class="role-logo" style="display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:14px;"><img decoding="async" width="462" height="220" src="images/logo-tfaa.webp" alt="社團法人台灣食農創生發展協會標誌" style="height:96px;width:auto;display:block;" loading="lazy"><img decoding="async" width="219" height="220" src="images/logo-farmylife.webp" alt="日日好田 Farmy Life 標誌" style="height:104px;width:auto;display:block;" loading="lazy"></div>
         <h3>台灣食農創生發展協會</h3>
         <p>食農講座、企業 ESG 合作、地方創生</p>
         <p>電話 0910-802-201</p>
         <a href="https://docs.google.com/forms/d/1XNw3Br9A2r7vMPQqw35krK0zvW0-42vA7LGPt9bFevo/viewform" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">預約講座 →</a><br><a href="https://www.farmylife.org.tw/?utm_source=ziangyou.tw&utm_medium=referral&utm_campaign=personal_site" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;color:var(--teal-dark);margin:0 18px 8px 0;">日日好田官網 →</a>
       </div>
       <div class="issue-card">
-        <img class="role-logo" src="images/logo-greenparty.jpg" alt="台灣綠黨標誌" style="height:110px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
+        <img decoding="async" width="220" height="220" class="role-logo" src="images/logo-greenparty.webp" alt="台灣綠黨標誌" style="height:110px;width:auto;display:block;margin-bottom:14px;" loading="lazy">
         <h3>綠黨與問政</h3>
         <p>陳情、地方公共事務、媒體採訪</p>
         <p>電話 0910-802-201</p>
