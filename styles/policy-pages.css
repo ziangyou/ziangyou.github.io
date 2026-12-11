@@ -79,3 +79,4 @@ img{max-width:100%;display:block}
 .footer-links a{color:rgba(255,255,255,.6)}
 .footer-links a:hover{color:var(--teal-light)}
 .footer-copy{font-size:.78rem;color:rgba(255,255,255,.35)}
+a.img-link{display:contents}a.img-link:focus-visible img{outline:3px solid #0f766e;outline-offset:2px}
