@@ -29,8 +29,8 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://ziangyou.tw/","name":"游子昂","alternateName":"游子昂｜格外農品執行長・ESG食農講師・台灣綠黨","url":"https://ziangyou.tw/","inLanguage":"zh-TW"}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap"></noscript>
   <style>
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
     :root{--teal:#12A88A;--teal-text:#09604F;--teal-light:#1ECFAD;--teal-dark:#0C7A65;--gold:#EEC030;--dark:#071622;--dark-2:#0D2A38;--text:#1A2E28;--muted:#557A6E;--pale:#EAF5F1;--white:#fff;--border:#C8E8DF;--radius:12px;--shadow:0 4px 24px rgba(12,122,101,.12)}
@@ -393,7 +393,11 @@ n.callMethod.apply(n,arguments):n.queue.push(arguments)};
 if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
 n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
+/* 效能：延後載入 fbevents.js（首次互動或 3.5 秒後），init/PageView 先排入佇列，載入後照常送出 */
+var evs=['scroll','touchstart','click','keydown'];
+var go=function(){if(go.d)return;go.d=1;evs.forEach(function(ev){removeEventListener(ev,go,{passive:true})});s.parentNode.insertBefore(t,s)};
+evs.forEach(function(ev){addEventListener(ev,go,{once:true,passive:true})});
+setTimeout(go,3500)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '1782786306235550');
 fbq('track', 'PageView');
